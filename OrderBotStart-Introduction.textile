@@ -1,0 +1,4 @@
+Welcome to the OrderBotStart wiki!
+## This App is a SMS chat bot for a food booth, customers can order dishes by their mobile phones. 
+
+OrderBotStart is perfect for someone who want to order a dish without installing any new app on his phone. And the customer prefer to text rather than call someone up. This simple SMS chat bot that uses the basic building blocks of javascript, sequence, selection, iteration, arrays, dictionaries and objects. The chatbot will allow you to order your favourite takeout dishes from your dream restaurant via SMS.
